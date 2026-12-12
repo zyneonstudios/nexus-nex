@@ -14,14 +14,15 @@
     "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/26.1.json",
     "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/1.21.json",
     "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/1.20.json",
+
+    "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/vulkan.json"
+  ],
+  "instances_inactive": [
     "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/1.19.json",
     "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/1.18.json",
     "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/1.17.json",
     "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/1.16.json",
 
-    "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/vulkan.json"
-  ],
-  "instances_inactive": [
     "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/projects/empires.json",
     "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/cinematica.json",
     "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/cinematica4.json",
