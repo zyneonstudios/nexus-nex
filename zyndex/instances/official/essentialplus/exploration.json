@@ -8,11 +8,11 @@
       "description": "Essential+ Exploration allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. It comes with some new transitions and exploration tweaks. You can also easily invite friends to your worlds and play together!",
       "name": "Essential+ Exploration",
       "summary": "Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
-      "version": "2.5.0-f1"
+      "version": "2.6.0"
     },
     "meta": {
       "description": "Essential+ Exploration allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. It comes with some new transitions and exploration tweaks. You can also easily invite friends to your worlds and play together!",
-      "download": "https://b.nerotv.live/essentialplus/pack/26.3/essentialplus-exploration-26.3-2.5.0.zip",
+      "download": "https://b.nerotv.live/essentialplus/pack/26.4/essentialplus-exploration-26.4-2.6.0.zip",
       "isEditable": false,
       "isHidden": false,
       "forceUpdates": true,
@@ -32,7 +32,7 @@
     },
     "versions": {
       "fabric": "0.20.1",
-      "minecraft": "26.3"
+      "minecraft": "26.4"
     }
   },
   "scheme": "2024.7"
