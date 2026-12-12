@@ -8,11 +8,11 @@
       "description": "Essential+ Exploration allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. It comes with some new transitions and exploration tweaks. You can also easily invite friends to your worlds and play together!",
       "name": "Essential+ Exploration",
       "summary": "Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
-      "version": "2.5.0"
+      "version": "2.5.0-f1"
     },
     "meta": {
       "description": "Essential+ Exploration allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. It comes with some new transitions and exploration tweaks. You can also easily invite friends to your worlds and play together!",
-      "download": "https://www.wolkenspeicher.cloud/index.php/s/Az96iHP3p6DymH7/download",
+      "download": "https://b.nerotv.live/essentialplus/pack/26.3/essentialplus-exploration-26.3-2.5.0.zip",
       "isEditable": false,
       "isHidden": false,
       "forceUpdates": true,
@@ -25,10 +25,10 @@
       ]
     },
     "resources": {
-      "background": "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/background.webp",
-      "icon": "https://www.wolkenspeicher.cloud/index.php/s/wQfiTF75Cw8WxHW/download",
-      "logo": "https://www.wolkenspeicher.cloud/index.php/s/rNZSmanwYi8M2Xn/download",
-      "thumbnail": "https://www.wolkenspeicher.cloud/index.php/s/wQfiTF75Cw8WxHW/download"
+      "background": "https://b.nerotv.live/essentialplus/design/exploration.webp",
+      "icon": "https://b.nerotv.live/essentialplus/design/icon/exploration.webp",
+      "logo": "https://b.nerotv.live/essentialplus/design/logo/exploration.webp",
+      "thumbnail": "https://b.nerotv.live/essentialplus/design/icon/exploration.webp"
     },
     "versions": {
       "fabric": "0.20.1",

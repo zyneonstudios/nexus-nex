@@ -8,11 +8,11 @@
       "description": "Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
       "name": "Essential+ VR",
       "summary": "Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
-      "version": "2.5.0"
+      "version": "2.5.0-f1"
     },
     "meta": {
       "description": "Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
-      "download": "https://www.wolkenspeicher.cloud/index.php/s/XxHH73kYD5RH7Ms/download",
+      "download": "https://b.nerotv.live/essentialplus/pack/26.3/essentialplus-vr-26.3-2.5.0.zip",
       "isEditable": false,
       "isHidden": false,
       "forceUpdates": true,
@@ -26,10 +26,10 @@
       ]
     },
     "resources": {
-      "background": "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/background.webp",
-      "icon": "https://www.wolkenspeicher.cloud/index.php/s/89iFyfP86XfDsJM/download",
-      "logo": "https://www.wolkenspeicher.cloud/index.php/s/PykoKpFyrnn4kEG/download",
-      "thumbnail": "https://www.wolkenspeicher.cloud/index.php/s/89iFyfP86XfDsJM/download"
+      "background": "https://b.nerotv.live/essentialplus/design/latest.webp",
+      "icon": "https://b.nerotv.live/essentialplus/design/icon/virtual-reality.webp",
+      "logo": "https://b.nerotv.live/essentialplus/design/logo/virtual-reality.webp",
+      "thumbnail": "https://b.nerotv.live/essentialplus/design/icon/virtual-reality.webp"
     },
     "versions": {
       "fabric": "0.20.1",

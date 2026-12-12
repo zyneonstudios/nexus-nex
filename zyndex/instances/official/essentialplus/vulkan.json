@@ -8,11 +8,11 @@
       "description": "Essential+ with Vulkan optimization! Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
       "name": "Essential+ Latest (Vulkan)",
       "summary": "Essential+ with Vulkan optimization! Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
-      "version": "2.5.1"
+      "version": "2.5.1-f1"
     },
     "meta": {
       "description": "Essential+ with Vulkan optimization! Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
-      "download": "https://b.nerotv.live/essentialplus-vulkan-26.3-2.5.1.zip",
+      "download": "https://b.nerotv.live/essentialplus/pack/26.3/essentialplus-vulkan-26.3-2.5.1.zip",
       "isEditable": false,
       "isHidden": false,
       "forceUpdates": true,
@@ -26,10 +26,10 @@
       ]
     },
     "resources": {
-      "background": "https://zyneonstudios.github.io/nexus-nex/zyndex/instances/official/essentialplus/background.webp",
-      "icon": "https://www.wolkenspeicher.cloud/index.php/s/RDiSQjbtQqeHwS6/download",
-      "logo": "https://www.wolkenspeicher.cloud/index.php/s/rC9xDpBWAR5PGet/download",
-      "thumbnail": "https://www.wolkenspeicher.cloud/index.php/s/RDiSQjbtQqeHwS6/download"
+      "background": "https://b.nerotv.live/essentialplus/design/beta.webp",
+      "icon": "https://b.nerotv.live/essentialplus/design/icon/latest.webp",
+      "logo": "https://b.nerotv.live/essentialplus/design/logo/latest-beta.webp",
+      "thumbnail": "https://b.nerotv.live/essentialplus/design/icon/latest.webp"
     },
     "versions": {
       "fabric": "0.20.1",
